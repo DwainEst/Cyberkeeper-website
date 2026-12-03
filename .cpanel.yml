@@ -1,0 +1,7 @@
+---
+# cPanel Git deployment. Replace CPANELUSER with your cPanel username
+# (shown top-right in cPanel, or in the "Home Directory" path, e.g. /home/abc123xyz).
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/CPANELUSER/public_html/
+    - /bin/cp -R public/. $DEPLOYPATH

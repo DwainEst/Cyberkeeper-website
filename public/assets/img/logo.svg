@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" role="img" aria-label="Cyberkeeper">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14b8a6"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+  </defs>
+  <path d="M20 3 36 9v12c0 11-7 19-16 23C11 40 4 32 4 21V9z" fill="url(#g)"/>
+  <circle cx="20" cy="19" r="5" fill="#fff"/>
+  <path d="M17.5 22h5l1.5 10h-8z" fill="#fff"/>
+  <text x="46" y="32" font-family="Plus Jakarta Sans, Segoe UI, Arial, sans-serif" font-size="23" font-weight="800" fill="#0b1b33" letter-spacing="-0.5">Cyber<tspan fill="#0e9488">keeper</tspan></text>
+</svg>
